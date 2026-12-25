@@ -74,6 +74,7 @@ See [Contributing](#contributing).
 ## Appraisal and Metrics
 
 - [Ahrefs](https://ahrefs.com) - DR, backlinks, traffic estimates, focus on SEO/GEO.
+- [domains.fun](https://domains.fun/bulk-domain-appraisal) - Compares estimated resale ranges, similar sales and renewal costs for up to 200 domains from a list or CSV.
 - [Estibot](https://www.estibot.com) - Domain appraisals.
 - [GoDaddy Appraisal](https://www.godaddy.com/domain-value-appraisal) - Appraisal tool of GoDaddy, mixed reception.
 - [Majestic](https://majestic.com) - Trust Flow, Citation Flow, and backlink history, focus on SEO.
