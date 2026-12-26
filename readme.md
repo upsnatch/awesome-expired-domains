@@ -69,6 +69,7 @@ See [Contributing](#contributing).
 
 - [DomainTools](https://whois.domaintools.com) - WHOIS history and registration lookup.
 - [Notify.domains](https://notify.domains) - Alerts when a watched domain changes expiry, auction, marketplace, DNS, or SSL status.
+- [Tarantula SEO PBN Domain Checklist](https://tarantulaseo.com/blog/pbn-domain-selection/) - Manual checks for live backlinks, historical URLs and page restoration costs before bidding.
 - [Wayback Machine](https://web.archive.org) - Archived snapshots of the previous website(s) hosted on a specific domain.
 
 ## Appraisal and Metrics
