@@ -68,6 +68,7 @@ See [Contributing](#contributing).
 ## Tools
 
 - [DomainTools](https://whois.domaintools.com) - WHOIS history and registration lookup.
+- [Dotslug](https://dotslug.com/compare/cloudflare-vs-porkbun-vs-spaceship) - Compares standard renewal prices across registrars to estimate the cost of holding an expired domain after purchase.
 - [Notify.domains](https://notify.domains) - Alerts when a watched domain changes expiry, auction, marketplace, DNS, or SSL status.
 - [Wayback Machine](https://web.archive.org) - Archived snapshots of the previous website(s) hosted on a specific domain.
 
